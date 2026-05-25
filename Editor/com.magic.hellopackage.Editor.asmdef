@@ -1,0 +1,18 @@
+{
+    "name": "com.magic.hellopackage.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:052247f96e2b1674aa3273625e687c98"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,11 @@
+{
+  "name": "com.magic.hellopackage",
+  "version": "1.0.0",
+  "displayName": "Hello Package",
+  "description": "This is an example package",
+  "unity": "6.0",
+  "keywords": ["level" , "editor" , "example" , "upm"],
+  "author": {
+    "name": "magic"
+  }
+}
